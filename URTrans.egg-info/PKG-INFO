@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: URTrans
+Version: 0.1
+Requires-Dist: torch
+Requires-Dist: transformers
+Requires-Dist: t2_pipeline
+Dynamic: requires-dist
